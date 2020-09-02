@@ -11,6 +11,7 @@ So after you logged into the Azure you need to have a place where you will deplo
 * Go to App Services (Can be located on the top bar and if not search for it)
 * Press _Add_ button
 * Next fill the Basics page as listed below: 
+
 > Subscription -> Any available
 
 > Resource Group -> BookCrossing-Lv514-Dev or Any available
@@ -32,4 +33,39 @@ So after you logged into the Azure you need to have a place where you will deplo
 * Press Review + Create
 * Press Create
 
-3. Step three - create Azure App Service
+3. Step three - Configure deployment
+
+* Go to your new App Service
+* Press the _Deployment Center_ button under Deployment
+* Next chose _Local Git_ under Continuous Deployment (CI / CD)
+* After chose _App Service build service_
+* Press _Finish_
+
+4. Step four - Change Configuration 
+
+* Go to your new App Service
+* Press the _Configuration_ button under Settings
+* Press _New application settings_ under Application settings
+* Next Add such settings:
+
+> ASPNETCORE_ENVIRONMENT = Production
+
+> PROJECT = src/BookCrossingBackEnd/BookCrossingBackEnd.csproj
+
+*  Press _Save_ button 
+
+5. Step five - Change CORS policy (If you have front-end deployed)
+
+* Go to your new App Service
+
+* Press the _CORS_ button under API
+
+* Check the _Enable Access-Control-Allow-Credentials_ field under Request Credentials
+
+* And Paste the link to the front-end site into the empty field under Allowed Origins
+
+6. Step six - Deploy your application manually (Here is how to connect Travis-CI (insert link here) )
+
+If you haven't already installed git you need it now to do finish this part.
+
+* Clone ba
