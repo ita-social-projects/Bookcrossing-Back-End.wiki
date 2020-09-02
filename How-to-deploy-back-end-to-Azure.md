@@ -6,7 +6,7 @@ Here lies step-by-step guidance on how to deploy this back-end to Microsoft Azur
 
 2. Step two - create Azure App Service
 
-So after you logged into the Azure you need to have a place where you will deploy your application. This place called Azure App Service and basically it's a virtual machine which is fully managed by Azure itself. Only thing you need to do is to create and define what framework will it use and some extra variables. Let's start:
+So after you logged into the Azure you need to have a place where you will deploy your application. This place called Azure App Service and basically it creates a virtual machine for your needs which is fully managed by Azure itself. Only thing you need to do is to create and define what framework will it use and some extra variables. Let's start:
 
 * Go to App Services (Can be located on the top bar and if not search for it)
 * Press _Add_ button
@@ -54,7 +54,26 @@ So after you logged into the Azure you need to have a place where you will deplo
 
 *  Press _Save_ button 
 
-5. Step five - Change CORS policy (If you have front-end deployed)
+5. Step five - Deploy your application manually (Skip if you need CI/CD pipeline (insert link here) )
+
+First we gonna start by getting credentials and Git Clone URL you need to deploy your application. They can be found in Deployment Center -> Deployment Credentials.
+
+* Clone back-end repository on your local machine using _**git clone https://github.com/ita-social-projects/Bookcrossing-Back-End.git**_ command
+
+###### Note: You also need to add file called appsetting.json which contains connection strings to databases (ask developer for this file), and move it to src/BookCrossingBackEnd/ folder!
+* Move to folder with cloned repository and run _**rm -rf .git**_ command
+
+* Run _**git init**_ command
+
+* Run _**git remote add origin { _Git Clone URL_ }**_ command
+
+* Run _**git add --all**_ and _**git commit -m "any message"**_ commands
+
+* Run _**git push origin master**_ command 
+
+* Input username and password you got from Deployment Center
+
+6. Step six - Change CORS policy (If you have front-end deployed)
 
 * Go to your new App Service
 
@@ -64,8 +83,8 @@ So after you logged into the Azure you need to have a place where you will deplo
 
 * And Paste the link to the front-end site into the empty field under Allowed Origins
 
-6. Step six - Deploy your application manually (Here is how to connect Travis-CI (insert link here) )
+7. Step seven - Get yourself a treat
+ 
+Good job well done.
 
-If you haven't already installed git you need it now to do finish this part.
-
-* Clone ba
+If you followed every step that means now you have front-end and back-end deployed on Azure and fully working with eachother.
