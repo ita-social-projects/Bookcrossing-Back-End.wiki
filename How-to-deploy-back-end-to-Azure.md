@@ -1,4 +1,4 @@
-Here lies step-by-step guidance on how to deploy this back-end to Microsoft Azure.
+Here lies step-by-step guidance on how to deploy back-end to Microsoft Azure.
 
 1. Step one - create account on Azure
 
