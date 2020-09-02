@@ -37,8 +37,8 @@ So after you logged into the Azure you need to have a place where you will deplo
 
 * Go to your new App Service
 * Press the _Deployment Center_ button under Deployment
-* Next chose _Local Git_ under Continuous Deployment (CI / CD)
-* After chose _App Service build service_
+* Next choose _Local Git_ under Continuous Deployment (CI / CD)
+* After choose _App Service build service_
 * Press _Finish_
 
 4. Step four - Change Configuration 
