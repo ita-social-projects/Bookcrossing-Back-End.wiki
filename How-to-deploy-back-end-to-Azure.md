@@ -87,4 +87,4 @@ First we gonna start by getting credentials and Git Clone URL you need to deploy
  
 Good job well done.
 
-If you followed every step that means now you have front-end and back-end deployed on Azure and fully working with eachother.
+If you followed every step that means now you have working front and back end deployed on Azure.
