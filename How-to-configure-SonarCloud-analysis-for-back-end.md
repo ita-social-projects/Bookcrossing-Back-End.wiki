@@ -23,6 +23,6 @@ Ask the product owner to add you to the organisation or create one yourself
 * In step 3 value of sonar.projectKey will be value of SONAR_KEY variable
 * Value of sonar.organization will be value of SONAR_ORG variable
 
-4. Step four - enjoy the view
+4. Step four - Get yourself a cookie
 
-Good job!
+Well done!
