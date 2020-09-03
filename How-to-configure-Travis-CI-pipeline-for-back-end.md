@@ -25,8 +25,12 @@ You need an account so you can create a pipeline, duh.
 
 > AZURE_WA_USERNAME = {Username from Azure App Service -> Deployment Center -> Deployment Credentials but put \ before $ sign}
 
-> SONAR_TOKEN = {Token from [SonarCloud](http://google.com/SonarCloud)}
+> SONAR_TOKEN = {Token from [SonarCloud](https://sonarcloud.io)}
 
-4. Step four - enjoy the view
+> SONAR_ORG = {Organization name from [SonarCloud](https://sonarcloud.io)}
+
+> SONAR_KEY = {Key name from [SonarCloud](https://sonarcloud.io)}
+
+5. Step four - enjoy the view
 
 Good job!
