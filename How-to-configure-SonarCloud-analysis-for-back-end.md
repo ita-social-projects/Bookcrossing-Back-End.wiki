@@ -11,7 +11,7 @@ Ask the product owner to add you to the organisation or create one yourself
 * Press _Choose an organization on GitHub_ button
 * Choose the organisation
 * Select back-end repository and press _Save_ button
-* Continue next steps creating new organisation
+* Continue following next steps creating new organisation
 
 3. Step three - Add project
 
