@@ -31,6 +31,6 @@ You need an account so you can create a pipeline, duh.
 
 > SONAR_KEY = {Key name from [SonarCloud](https://sonarcloud.io)}
 
-5. Step four - enjoy the view
+4. Step four - enjoy the view
 
 Good job!
