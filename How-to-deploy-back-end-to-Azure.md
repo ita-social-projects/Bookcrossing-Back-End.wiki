@@ -54,7 +54,7 @@ So after you logged into the Azure you need to have a place where you will deplo
 
 *  Press _Save_ button 
 
-5. Step five - Deploy your application manually (Skip if you need CI/CD pipeline (insert link here) )
+5. Step five - Deploy your application manually (Skip if you need [CI/CD pipeline](https://github.com/ita-social-projects/Bookcrossing-Back-End/wiki/How-to-configure-Travis-CI-pipeline-for-back-end) )
 
 First we gonna start by getting credentials and Git Clone URL you need to deploy your application. They can be found in Deployment Center -> Deployment Credentials.
 
