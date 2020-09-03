@@ -27,9 +27,9 @@ You need an account so you can create a pipeline, duh.
 
 > SONAR_TOKEN = {Token from [SonarCloud](https://github.com/ita-social-projects/Bookcrossing-Back-End/wiki/How-to-configure-SonarCloud-analysis-for-back-end)}
 
-> SONAR_ORG = {Organization name from [SonarCloud](https://github.com/ita-social-projects/Bookcrossing-Back-End/wiki/How-to-configure-SonarCloud-analysis-for-back-end)}
-
 > SONAR_KEY = {Key name from [SonarCloud](https://github.com/ita-social-projects/Bookcrossing-Back-End/wiki/How-to-configure-SonarCloud-analysis-for-back-end)}
+
+> SONAR_ORG = {Organization name from [SonarCloud](https://github.com/ita-social-projects/Bookcrossing-Back-End/wiki/How-to-configure-SonarCloud-analysis-for-back-end)}
 
 4. Step four - enjoy the view
 
