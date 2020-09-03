@@ -1,4 +1,4 @@
-Here you can find step-by-step guidance on how to configure CI/CD pipeline using Travis-CI.
+Here you can find step-by-step guidance on how to create analysis of your project using SonarCloud and connecting it to Travis-CI
 
 1. Step one - create account on Travis-CI
 
