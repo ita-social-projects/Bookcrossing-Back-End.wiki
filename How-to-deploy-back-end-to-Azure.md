@@ -60,7 +60,7 @@ First we gonna start by getting credentials and Git Clone URL you need to deploy
 
 * Clone back-end repository on your local machine using _**git clone https://github.com/ita-social-projects/Bookcrossing-Back-End.git**_ command
 
-###### Note: You also need to add file called appsetting.json which contains connection strings to databases (ask developer for this file), and move it to src/BookCrossingBackEnd/ folder!
+###### Note: You also need to add file called appsetting.json which contains connection strings to databases (ask developer for this file), and move it to src/BookCrossingBackEnd/ folder! Also comment this file out of .gitignore file!
 * Move to folder with cloned repository and run _**rm -rf .git**_ command
 
 * Run _**git init**_ command
