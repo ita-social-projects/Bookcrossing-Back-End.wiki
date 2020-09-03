@@ -73,7 +73,7 @@ First we gonna start by getting credentials and Git Clone URL you need to deploy
 
 * Input username and password you got from Deployment Center
 
-6. Step six - Change CORS policy (If you have front-end deployed)
+6. Step six - Change CORS policy (If you have [front-end deployed](https://github.com/ita-social-projects/Bookcrossing-Front-End/wiki/How-to-deploy-front-end-to-Azure))
 
 * Go to your new App Service
 
