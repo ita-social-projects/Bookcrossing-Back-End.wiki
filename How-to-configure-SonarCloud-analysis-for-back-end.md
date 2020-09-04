@@ -20,8 +20,8 @@ Ask the product owner to add you to the organisation or create one yourself
 * Press _Set Up_ button
 * Choose the _With Travis CI_ option
 * This token is needed as value of SONAR_TOKEN variable in [Travis-CI](https://github.com/ita-social-projects/Bookcrossing-Back-End/wiki/How-to-configure-Travis-CI-pipeline-for-back-end)
-* In step 3 value of sonar.projectKey will be value of SONAR_KEY variable
-* Value of sonar.organization will be value of SONAR_ORG variable
+* In step 3 value of sonar.projectKey is used in the .travis.yml
+* Value of sonar.organization will be used in the .travis.yml
 
 4. Step four - Get yourself a cookie
 
