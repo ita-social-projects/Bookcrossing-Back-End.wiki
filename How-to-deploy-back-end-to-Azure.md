@@ -57,37 +57,38 @@ So after you logged into the Azure you need to have a place where you will deplo
 5. Step five - Drop appsettings.json file into service
 
 * Install [FileZilla](https://filezilla-project.org/download.php?type=client)
+* Ask one of the developers to give you the latest appsetting.json file
+* Open FileZillla and use credentials:
 
-5. Step five - Deploy your application manually (Skip if you need [CI/CD pipeline](https://github.com/ita-social-projects/Bookcrossing-Back-End/wiki/How-to-configure-Travis-CI-pipeline-for-back-end) )
+> Host = Deployment Center -> Deployment Credentials -> FTP/FTPS -> FTPS Endpoint
+
+> Username = Deployment Center -> Deployment Credentials -> Username
+
+> Password = Deployment Center -> Deployment Credentials -> Password
+
+* Press _Quickconnect_ button
+* Next drag the appsettings.json file from the left to /site/wwwroot on the right
+* Close the FileZilla
+
+6. Step six - Deploy your application manually (Skip if you need [CI/CD pipeline](https://github.com/ita-social-projects/Bookcrossing-Back-End/wiki/How-to-configure-Travis-CI-pipeline-for-back-end) )
 
 First we gonna start by getting credentials and Git Clone URL you need to deploy your application. They can be found in Deployment Center -> Deployment Credentials.
 
 * Clone back-end repository on your local machine using _**git clone https://github.com/ita-social-projects/Bookcrossing-Back-End.git**_ command
-
-###### Note: You also need to add file called appsetting.json which contains connection strings to databases (ask developer for this file), and move it to src/BookCrossingBackEnd/ folder! Also comment this file out of .gitignore file!
 * Move to folder with cloned repository and run _**rm -rf .git**_ command
-
 * Run _**git init**_ command
-
 * Run _**git remote add origin { _Git Clone URL_ }**_ command
-
 * Run _**git add --all**_ and _**git commit -m "any message"**_ commands
-
 * Run _**git push origin master**_ command 
-
 * Input username and password you got from Deployment Center
 
-6. Step six - Change CORS policy (If you have [front-end deployed](https://github.com/ita-social-projects/Bookcrossing-Front-End/wiki/How-to-deploy-front-end-to-Azure))
+7. Step seven - Change CORS policy (If you have [front-end deployed](https://github.com/ita-social-projects/Bookcrossing-Front-End/wiki/How-to-deploy-front-end-to-Azure))
 
 * Go to your new App Service
-
 * Press the _CORS_ button under API
-
 * Check the _Enable Access-Control-Allow-Credentials_ field under Request Credentials
-
 * And Paste the link to the front-end site into the empty field under Allowed Origins
-
-7. Step seven - Get yourself a treat
+8. Step eight - Get yourself a treat
  
 Good job well done.
 
