@@ -27,11 +27,11 @@ You need an account so you can create a pipeline, duh.
 
 > SONAR_TOKEN = {Token from [SonarCloud](https://github.com/ita-social-projects/Bookcrossing-Back-End/wiki/How-to-configure-SonarCloud-analysis-for-back-end)}
 
-* Go to [.travis.yml](https://github.com/ita-social-projects/Bookcrossing-Back-End/blob/develop/.travis.yml) file and change in the first line of the script /k:"{ Key from [SonarCloud](https://github.com/ita-social-projects/Bookcrossing-Back-End/wiki/How-to-configure-SonarCloud-analysis-for-back-end) }"
+* Go to [.travis.yml](https://github.com/ita-social-projects/Bookcrossing-Back-End/blob/develop/.travis.yml) file and change in the first line of the script /k:"{ _Key_ from [SonarCloud](https://github.com/ita-social-projects/Bookcrossing-Back-End/wiki/How-to-configure-SonarCloud-analysis-for-back-end) }"
 
-* Go to [.travis.yml](https://github.com/ita-social-projects/Bookcrossing-Back-End/blob/develop/.travis.yml) file and change in the first line of the script /o:" { Organization name from [SonarCloud](https://github.com/ita-social-projects/Bookcrossing-Back-End/wiki/How-to-configure-SonarCloud-analysis-for-back-end) }"
+* Go to [.travis.yml](https://github.com/ita-social-projects/Bookcrossing-Back-End/blob/develop/.travis.yml) file and change in the first line of the script /o:" { _Organization name_ from [SonarCloud](https://github.com/ita-social-projects/Bookcrossing-Back-End/wiki/How-to-configure-SonarCloud-analysis-for-back-end) }"
 
-* Go to [.travis.yml](https://github.com/ita-social-projects/Bookcrossing-Back-End/blob/develop/.travis.yml) file and change addons -> sonarcloud -> organization: "{ Organization name from [SonarCloud](https://github.com/ita-social-projects/Bookcrossing-Back-End/wiki/How-to-configure-SonarCloud-analysis-for-back-end) }"
+* Go to [.travis.yml](https://github.com/ita-social-projects/Bookcrossing-Back-End/blob/develop/.travis.yml) file and change addons -> sonarcloud -> organization: "{ _Organization name_ from [SonarCloud](https://github.com/ita-social-projects/Bookcrossing-Back-End/wiki/How-to-configure-SonarCloud-analysis-for-back-end) }"
 
 4. Step four - enjoy the view
 
